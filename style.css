@@ -1,0 +1,263 @@
+/* ====== NAVBAR ====== */
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: #f5f5f5;
+  flex-direction: column;
+  align-items: center;
+}
+
+.nav {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 62%;
+  padding: 0px 9px;
+  border-radius: 49px;
+  background: linear-gradient(90deg, #b3d4ff, #c9b6ff);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+  z-index: 999;
+  flex-grow: 1;
+  opacity: 0.95;
+  backdrop-filter: blur(19px);
+}
+
+/* Logo */
+.logo {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 0px;
+  margin-top: 0px;
+  border: 0px;
+  padding: 0px;
+}
+.nav-left img:hover {
+  transform: scale(1.19);
+  transition: transform 0.31s ease;
+}
+
+/* NAV CENTER */
+.nav-center {
+  list-style: none;
+  display: flex;
+  gap: 94px;
+  font-size: 22px;
+  box-sizing: border-box;
+}
+.nav-center li:hover {
+  transition: transform 0.31s ease;
+}
+
+.nav-center a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+.nav-center a:hover {
+  color: #ffff;
+  text-shadow: 0 0 10px #ff80ff;
+}
+/* NAV RIGHT */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 20px;
+}
+.nav-right :hover {
+  transform: scale(1.19);
+  transition: transform 0.31s ease;
+}
+.search-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.search-icon:hover {
+  transform: scale(1.19);
+  transition: transform 0.31s ease;
+}
+.lang-icon {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+.lang-icon:hover {
+  transform: scale(1.19);
+  transition: transform 0.31s ease;
+}
+
+/* ====== BUTTONS ====== */
+.btns {
+  display: flex;
+}
+.btn {
+  padding: 0.5rem 1.5rem;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 1rem;
+  background: #38bdf8;
+  color: #0f172a;
+  box-shadow: 0 0 15px #38bdf8;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.btn:hover {
+  background: #0aa9f3;
+  box-shadow: 0 0 25px #0aa9f3;
+}
+/* Switch (dark mode button) */
+.switch {
+  position: relative;
+  width: 55px;
+  height: 28px;
+  display: inline-block;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #ccc;
+  border-radius: 34px;
+  transition: 0.3s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 22px;
+  width: 22px;
+  left: 3px;
+  bottom: 3px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+input:checked + .slider {
+  background: #111;
+}
+
+input:checked + .slider:before {
+  transform: translateX(27px);
+  background: #fff;
+}
+
+/* Banner */
+.banner {
+  width: 93%;
+  height: auto;
+  margin: 20px auto;
+  padding-top: 130px;
+}
+
+.banner img {
+  border-radius: 35px;
+  object-fit: cover;
+  width: 1100px;
+  height: 500px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  object-fit: cover; /* không méo, không mờ */
+  image-rendering: auto;
+  overflow: hidden;
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15);
+}
+.banner img:hover {
+  transform: scale(1.03);
+  transition: transform 0.31s ease;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 34px;
+  margin-top: 14px;
+  font-family: serif;
+}
+/* ===== DARK MODE ===== */
+body.dark {
+  background-color: #141e30;
+  color: white;
+}
+
+/* Navbar dark */
+body.dark .nav {
+  background: linear-gradient(90deg, #141e30, #243b55);
+}
+
+body.dark .nav a {
+  color: white;
+}
+
+/* Slider toggle đổi màu */
+body.dark .slider {
+  background: #444;
+}
+
+body.dark .slider:before {
+  background: #fff;
+}
+.flexbox {
+  display: flex;
+  width: 90%;
+  margin: 31px auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 19px;
+  justify-content: center;
+  align-content: center;
+  flex-wrap: wrap;
+}
+
+.flexbox img {
+  width: 100%;
+  min-height: 280px;
+  object-fit: cover;
+  border-radius: 19px;
+  border: 3px solid #ddd;
+}
+.flexbox img:hover {
+  transform: scale(1.13);
+  transition: transform 0.31s ease;
+}
+@media (max-width: 414px) {
+  .flexbox {
+    grid-template-columns: repeat(2, 1fr);
+    flex-wrap: wrap;
+  }
+
+  .nav {
+    width: 311px;
+    height: 62px;
+
+    gap: 2px;
+  }
+  .nav-center {
+    display: none; /* ẩn menu chữ trên mobile */
+  }
+}
+.flexbox img {
+  height: 200px;
+}
+.banner img {
+  width: 80%;
+  height: auto;
+}

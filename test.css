@@ -1,0 +1,34 @@
+  /* ===== NAVBAR ===== */
+  .nav {
+    width: 92%;
+    padding: 8px 14px;
+  }
+
+  .logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .nav-center {
+    display: none; /* ẩn menu chữ trên mobile */
+  }
+
+  .nav-right {
+    gap: 12px;
+    font-size: 20px;
+  }
+
+  /* ===== TITLE ===== */
+  .title {
+    font-size: 32px;
+    margin-top: 14px;
+  }
+
+  /* ===== GRID IMAGE ===== */
+  .flexbox {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .flexbox img {
+    height: 180px;
+  }

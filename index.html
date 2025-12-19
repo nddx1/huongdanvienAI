@@ -1,0 +1,64 @@
+`
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>liaojieyuenan.cn</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="nav">
+      <div class="nav-left">
+        <img src="nhomanh/logo-remove-bg.png" alt="logo" class="logo" />
+      </div>
+
+      <ul class="nav-center">
+        <li><a href="#">Trang chủ</a></li>
+        <li><a href="#">AI</a></li>
+        <li><a href="#">Liên hệ</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <button class="search-icon">
+          <img src="nhomanh/search.png" alt="" width="31" height="31" />
+        </button>
+        <button class="lang-icon">文A</button>
+
+        <label class="switch">
+          <input type="checkbox" id="modeToggle" />
+          <span class="slider"></span>
+        </label>
+        <div class="btns">
+          <button class="btn">Login</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- IMAGE BANNER -->
+    <div class="banner">
+      <img src="nhomanh/AIbanner.jpg" alt="AI Banner" />
+    </div>
+
+    <h1 class="title">Title</h1>
+
+    <!-- Dark Mode Script -->
+    <script>
+      const toggle = document.getElementById("modeToggle");
+
+      toggle.addEventListener("change", () => {
+        document.body.classList.toggle("dark");
+      });
+    </script>
+    <div class="flexbox">
+      <img class="box1" src="nhomanh/vietnamfood.jpg" alt="" />
+      <img class="box2" src="nhomanh/logo.png" alt="" />
+      <img class="box3" src="nhomanh/vietnamfashion.jpg" alt="" />
+      <img class="box4" src="nhomanh/vietnamfashion.jpg" alt="" />
+      <img class="box5" src="nhomanh/vietnamfashion.jpg" alt="" />
+      <img class="box6" src="nhomanh/vietnamfashion.jpg" alt="" />
+      <img class="box7" src="nhomanh/vietnamfashion.jpg" alt="" />
+      <img class="box8" src="nhomanh/vietnamfashion.jpg" alt="" />
+    </div>
+  </body>
+</html>
